@@ -1,1 +1,1 @@
-Solutions
+Topics covered are : linear regression , gradient descent , normal equation,feature normalisation.
